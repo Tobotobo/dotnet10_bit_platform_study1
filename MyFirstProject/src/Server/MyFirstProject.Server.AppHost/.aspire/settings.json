@@ -1,0 +1,7 @@
+{
+    "appHostPath": "../MyFirstProject.Server.AppHost.csproj",
+    "features": {
+        "deployCommandEnabled": "true",
+        "execCommandEnabled": "true"
+    }
+}

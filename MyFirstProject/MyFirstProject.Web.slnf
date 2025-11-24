@@ -1,0 +1,15 @@
+{
+  "solution": {
+    "path": "MyFirstProject.slnx",
+    "projects": [
+      "src\\Client\\MyFirstProject.Client.Core\\MyFirstProject.Client.Core.csproj",
+      "src\\Client\\MyFirstProject.Client.Web\\MyFirstProject.Client.Web.csproj",
+      "src\\Server\\MyFirstProject.Server.AppHost\\MyFirstProject.Server.AppHost.csproj",
+      "src\\Server\\MyFirstProject.Server.Api\\MyFirstProject.Server.Api.csproj",
+      "src\\Server\\MyFirstProject.Server.Shared\\MyFirstProject.Server.Shared.csproj",
+      "src\\Server\\MyFirstProject.Server.Web\\MyFirstProject.Server.Web.csproj",
+      "src\\Shared\\MyFirstProject.Shared.csproj",
+      "src\\Tests\\MyFirstProject.Tests.csproj"
+    ]
+  }
+}
